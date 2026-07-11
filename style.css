@@ -27,6 +27,12 @@
     cursor: pointer;
 }
 
+.global-btn:hover {
+    background-color: transparent;
+    border: 1px solid #1D4ED8;
+    color: orange;
+}
+
 
 /* General CSS */
 
@@ -87,6 +93,105 @@ nav ul li a {
     display: block;
 }
 
+/* Meet the Speakers Section Start */
+.meet-the-speakers-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding-bottom: 35px;
+    
+}
+
+.speakers-section-title {
+    text-align: center;
+    margin: 20px auto 35px;
+    font-size: 50px;
+}
+
+.speakers-section-card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 7px;
+    padding-bottom: 15px;
+    
+}
+
+.speakers-section-card img {
+    width: 100%;
+   
+}
+
+.speakers-section-card h2 a {
+    font-size: 17px;
+    text-decoration: none;
+    margin-left: 20px;
+    color: #2563EB;
+}
+
+.speakers-section-card h3 {
+    margin: 10px 0px 10px 20px;
+}
+
+.speakers-section-card p {
+    margin-left: 20px;
+    color: #575757;
+    margin-bottom: 10px;
+}
+
+/* Secure Your Spot Section Start */
+.secure-your-spot-section {
+
+}
+
+.secure-your-spot-section h1 {
+    text-align: center;
+    margin: 20px auto 15px;
+    font-size: 50px;
+}
+
+.secure-your-spot-section p {
+    color: #575757;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+ /* Secure Your Spot Section Start */
+
+.spot-pricing-card-section {
+
+}
+
+.pricing-card-white {
+
+}
+
+.pricing-card-black {
+    
+}
+
+.spot-pricing-card-section h3 {
+
+}
+
+.spot-pricing-card-section h4 {
+
+}
+
+.spot-pricing-card-section h5 {
+
+}
+
+.spot-pricing-card-section span {
+
+}
+
+.spot-pricing-card-section ul {
+
+}
+
+.spot-pricing-card-section ul li {
+
+}
 
 
 
