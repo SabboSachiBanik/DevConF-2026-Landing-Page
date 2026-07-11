@@ -30,7 +30,7 @@
 .global-btn:hover {
     background-color: transparent;
     border: 1px solid #1D4ED8;
-    color: orange;
+    color: #2563EB;
 }
 
 
@@ -109,7 +109,7 @@ nav ul li a {
 }
 
 .speakers-section-card {
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border: 1px solid #8080805e;
     border-radius: 7px;
     padding-bottom: 15px;
     
@@ -152,61 +152,135 @@ nav ul li a {
     color: #575757;
     font-size: 16px;
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 50px;
 }
 
  /* Secure Your Spot Section Start */
 
 .spot-pricing-card-section {
-
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
 }
 
 .pricing-card-white {
+    width: 33.3%;
+    border: 1px solid #8080805e;
+    border-radius: 10px;
+    padding: 25px;
+}
 
+.pricing-card-white:hover {
+    border: 5px solid red;
+    transform: scale(105%);
+    transition: ease 0.4s;
 }
 
 .pricing-card-black {
-    
+    background: #0D1B2A;
+    width: 33.3%;
+    border: 1px solid #8080805e;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.pricing-card-black:hover {
+    border: 5px solid greenyellow;
+    transform: scale(105%);
+    transition: ease 0.4s;
 }
 
 .pricing-card-white h3 {
-
+    color: #888888;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 500;
 }
 
 .pricing-card-white h4 {
-
+    font-size: 50px;
 }
 
 .pricing-card-white button {
+    text-transform: capitalize;
+    background-color: transparent;
+    padding: 10px;
+    color: #1D4ED8;
+    font-size: 18px;
+    width: 100%;
+    font-weight: bold;
+    border: 1px solid #2563EB;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 20px;
 
 }
 
-.pricing-card-black h3 {
+.pricing-card-white button:hover{
+    background-color: #2563EB;
+    color: #fff;
+}
+ 
 
+.pricing-card-black h3 {
+    color: #93C5FD;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 500;
 }
 
 .pricing-card-black h4 {
-
+    font-size: 50px;
+    color: #fff;
 }
 
 .pricing-card-black button {
-    
+    background-color: #2563EB;
+    text-transform: capitalize;
+    padding: 10px;
+    color: #FFF;
+    font-size: 18px;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 20px;
 }
 
-.spot-pricing-card-section h5 {
+.pricing-card-black button:hover {
+    background-color: transparent; 
+    color: #1D4ED8;
+    border: 1px solid #2563EB;
+}
+     
 
+.spot-pricing-card-section h5 {
+    color: #888888;
+    font-size: 15px;
+    font-weight: 500;
 }
 
 .spot-pricing-card-section span {
-
+    display: inline-block;
+    width: 100%;
+    border-bottom: 1px solid #8080805e;
 }
 
-.spot-pricing-card-section ul {
-
+.pricing-card-white ul li {
+    font-size: 15px;
+    color: #333333;
+    margin: 19px;
 }
 
-.spot-pricing-card-section ul li {
+.pricing-card-black ul li {
+    font-size: 15px;
+    color: #fff;
+    margin: 19px;
+}
 
+.spot-pricing-card-section ul li::marker {
+  color: #60A5FA; 
 }
 
 
