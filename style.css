@@ -50,8 +50,14 @@ nav ul {
     gap: 23px;
 }
 
-nav ul li {
-
+nav ul li a:hover {
+    border: navajowhite;
+    background-color: #1D4ED8;
+    padding: 10px;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: ease 0.5s;
 }
 
 nav ul li a {
@@ -156,6 +162,9 @@ nav ul li a {
 }
 
  /* Secure Your Spot Section Start */
+.secure-your-spot-section {
+    margin-bottom: 35px;
+}
 
 .spot-pricing-card-section {
     display: flex;
@@ -282,6 +291,127 @@ nav ul li a {
 .spot-pricing-card-section ul li::marker {
   color: #60A5FA; 
 }
+
+/* Ai Generated Contact Form */
+
+/* Contact Section */
+.contact-section {
+    align-items: center;
+    padding-top: 30px;
+}
+.contact{
+    width: 90%;
+    margin: 80px auto;
+    background: #fff;
+}
+
+.contact h1{
+    text-align: center;
+    margin: 20px auto 15px;
+    font-size: 50px;
+}
+
+.contact-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.contact-info{
+    width: 45%;
+}
+
+.contact-info h2{
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.contact-info p{
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.info{
+    margin-bottom: 25px;
+}
+
+.info h3{
+    color: #007BFF;
+    margin-bottom: 8px;
+}
+
+.contact-form{
+    width: 50%;
+}
+
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: .3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #007BFF;
+}
+
+.contact-form textarea{
+    resize: vertical;
+}
+
+.contact-form button{
+    padding: 15px;
+    background: #2563EB;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contact-form button:hover{
+    background: #0056b3;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form{
+        width: 100%;
+    }
+
+    .contact h1{
+        font-size: 38px;
+    }
+
+}
+
+
+
+
+
+
 
 /* Footer Section */
 
